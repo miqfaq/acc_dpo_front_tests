@@ -1,0 +1,19 @@
+.profile-page {
+  display: flex;
+  gap: 24px;
+  height: calc(100vh - 64px - 40px); // Высота экрана минус хедер и паддинги
+  padding: 20px;
+  box-sizing: border-box;
+
+  // === ЛЕВАЯ КОЛОНКА ===
+  &__sidebar {
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eaeaea;
+    overflow: hidden;
+  }
+}
